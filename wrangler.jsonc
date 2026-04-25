@@ -1,0 +1,27 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "notasplusoficail",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-03-03",
+    "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "notasunife",
+          "database_id": "4a634f5b-31ae-4f90-90f7-fd9514ac4acb"
+        }
+    ],
+    "secrets_store_secrets": [
+        {
+            "store_id": "6e97084707d84a5db9824f78867eff13",
+            "binding": "SECRET",
+            "secret_name": "notasplus"
+        }
+    ],
+	"observability": {
+		"enabled": true
+	}
+}
